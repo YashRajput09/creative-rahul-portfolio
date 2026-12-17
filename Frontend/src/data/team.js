@@ -1,0 +1,38 @@
+export const teamMembers = [
+  {
+    id: 1,
+    name: 'Rahul Rajput',
+    role: 'Founder & Lead Photographer',
+    image: '/myteam/rahul_about_me_image.png',
+    email: 'creativerahul3939@gmail.com',
+    instagram: 'https://www.instagram.com/rahul_rajput__39/',
+    bio: 'Capturing emotions, stories and moments through photography and cinematic storytelling.',
+  },
+  {
+    id: 2,
+    name: 'Yash Rajput',
+    role: 'Photographer & Video Editor',
+    image: '/myteam/yash-profile-image.jpeg',
+    email: 'rajputyash8561@gmail.com',
+    instagram: 'https://www.instagram.com/ysh_rajput_108/',
+    bio: 'Capturing meaningful moments and shaping them into polished visual stories through photography and thoughtful video editing.',
+  },
+  {
+    id: 3,
+    name: 'Abhisek Bhandari',
+    role: 'Videographer & Video Editor',
+    image: '/myteam/ab-profile-image.jpeg',
+    email: 'abhishekdhakad5317@gmail.com',
+    instagram: 'https://www.instagram.com/abhishekbhandari_07/',
+    bio: 'Transforming raw footage into compelling visual stories through creative editing and cinematic sequences.',
+  },
+  {
+    id: 4,
+    name: 'Ravi Rajput',
+    role: 'Photographer & Content Creator',
+    image: '/myteam/Ravi-profile-image.jpeg',
+    email: 'ravi81rajput@gmail.com',
+    instagram: null,
+    bio: 'Exploring unique perspectives and creating engaging visual content that connects with audiences. His Instagram account is currently disabled.',
+  },
+]
